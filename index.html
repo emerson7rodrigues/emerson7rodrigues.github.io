@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emerson S. Rodrigues | Data & Analytics Manager</title>
-  <meta name="description" content="Portfólio Executivo de Gerente de Dados e Analytics. Arquitetura Cloud, Governança, Liderança de Times e Estratégia Orientada a Negócios." />
+  <title>Emerson S. Rodrigues | Head de Dados & Gerente de Data Analytics</title>
+  <meta name="description" content="Portfólio Executivo de Emerson S. Rodrigues — Head de Dados, Gerente de Data Analytics e Data Strategy Lead. Arquitetura Cloud (Microsoft Fabric/AWS), Governança e Cultura Data-Driven." />
   
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,7 @@
       --text-muted: #64748b;
       --accent-primary: #38bdf8;
       --accent-secondary: #818cf8;
-      --accent-glow: rgba(56, 189, 248, 0.15);
+      --accent-glow: rgba(56, 189, 248, 0.14);
       --success: #34d399;
       --radius-md: 12px;
       --radius-lg: 18px;
@@ -70,7 +70,7 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(11, 15, 25, 0.82);
+      background: rgba(11, 15, 25, 0.85);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -84,7 +84,7 @@
 
     .brand {
       font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       letter-spacing: 0.04em;
       color: var(--text-primary);
       display: flex;
@@ -103,7 +103,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 26px;
       font-size: 0.9rem;
       font-weight: 500;
       color: var(--text-secondary);
@@ -142,7 +142,7 @@
 
     /* ================= HERO ================= */
     .hero {
-      padding: 96px 0 72px;
+      padding: 88px 0 72px;
       background: radial-gradient(circle at 80% 10%, rgba(56, 189, 248, 0.08), transparent 45%),
                   radial-gradient(circle at 15% 40%, rgba(129, 140, 248, 0.06), transparent 40%);
     }
@@ -151,7 +151,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -160,14 +160,14 @@
       border: 1px solid var(--border-highlight);
       padding: 6px 14px;
       border-radius: 999px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .hero h1 {
-      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-size: clamp(2.1rem, 4.8vw, 3.35rem);
       font-weight: 800;
       line-height: 1.15;
-      max-width: 860px;
+      max-width: 880px;
       margin-bottom: 22px;
     }
 
@@ -178,9 +178,9 @@
     }
 
     .hero-subtitle {
-      font-size: 1.12rem;
+      font-size: 1.08rem;
       color: var(--text-secondary);
-      max-width: 720px;
+      max-width: 760px;
       margin-bottom: 34px;
     }
 
@@ -188,7 +188,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 56px;
+      margin-bottom: 52px;
     }
 
     .btn {
@@ -244,24 +244,24 @@
       font-size: 1.85rem;
       font-weight: 800;
       color: var(--text-primary);
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     .metric-label {
       font-size: 0.85rem;
       color: var(--text-secondary);
-      line-height: 1.4;
+      line-height: 1.45;
     }
 
     /* ================= SECTIONS GENERAL ================= */
     section {
-      padding: 80px 0;
+      padding: 76px 0;
       border-top: 1px solid var(--border-subtle);
     }
 
     .section-header {
-      margin-bottom: 48px;
-      max-width: 680px;
+      margin-bottom: 44px;
+      max-width: 720px;
     }
 
     .section-kicker {
@@ -274,7 +274,7 @@
     }
 
     .section-title {
-      font-size: clamp(1.75rem, 3vw, 2.3rem);
+      font-size: clamp(1.7rem, 3vw, 2.25rem);
       font-weight: 700;
       margin-bottom: 12px;
     }
@@ -324,7 +324,7 @@
     }
 
     .case-title {
-      font-size: 1.38rem;
+      font-size: 1.35rem;
       font-weight: 700;
     }
 
@@ -365,7 +365,7 @@
 
     .cari-impact {
       background: rgba(52, 211, 153, 0.06);
-      border: 1px solid rgba(52, 211, 153, 0.2);
+      border: 1px solid rgba(52, 211, 153, 0.22);
       border-radius: 10px;
       padding: 14px 16px;
     }
@@ -412,6 +412,110 @@
       color: var(--text-secondary);
     }
 
+    /* ================= EXECUTIVE TIMELINE & EDUCATION ================= */
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+    }
+
+    .timeline-box, .edu-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+    }
+
+    .box-heading {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 20px;
+      padding-bottom: 22px;
+      border-left: 2px solid var(--border-highlight);
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+    }
+
+    .timeline-role {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-primary);
+    }
+
+    .timeline-meta {
+      font-size: 0.82rem;
+      color: var(--accent-primary);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .timeline-desc {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .edu-item {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .edu-item:last-of-type {
+      border-bottom: none;
+      margin-bottom: 22px;
+      padding-bottom: 0;
+    }
+
+    .edu-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    .edu-inst {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .cert-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .cert-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-primary);
+      background: var(--accent-glow);
+      border: 1px solid var(--border-highlight);
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
     /* ================= TECH STACK BY LAYER ================= */
     .stack-grid {
       display: grid;
@@ -430,9 +534,6 @@
       font-size: 1rem;
       color: var(--text-primary);
       margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
 
     .stack-pills {
@@ -492,7 +593,8 @@
       .metrics-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .pillars-grid {
+      .pillars-grid,
+      .exp-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -528,6 +630,7 @@
       <nav class="nav-links">
         <a href="#cases" data-i18n="nav_cases">Cases Executivos</a>
         <a href="#leadership" data-i18n="nav_leadership">Liderança & Governança</a>
+        <a href="#experience" data-i18n="nav_exp">Trajetória</a>
         <a href="#stack" data-i18n="nav_stack">Arquitetura & Stack</a>
         <a href="#contact" data-i18n="nav_contact">Contato</a>
       </nav>
@@ -543,38 +646,37 @@
   <main>
     <section class="hero" style="border-top: none;">
       <div class="container">
-        <div class="eyebrow" data-i18n="hero_eyebrow">Gerente de Dados & Analytics • Arquitetura Cloud & IA</div>
+        <div class="eyebrow" data-i18n="hero_eyebrow">Head de Dados • Gerente de Data Analytics • Data Strategy Lead</div>
         <h1 data-i18n="hero_title">
-          Transformando dados dispersos em <span>decisões executivas e escala operacional</span>.
+          Estruturando e escalando operações de dados para <span>decisões executivas e eficiência operacional</span>.
         </h1>
         <p class="hero-subtitle" data-i18n="hero_subtitle">
-          Líder de Dados com experiência na estruturação de áreas de Data Intelligence do zero, conectando Engenharia de Dados, BI, FP&A e Inteligência Artificial para gerar eficiência financeira e cultura orientada a resultados.
+          Líder de dados com 19 anos de atuação em TI e 7 anos dedicados a Dados e Analytics — liderando equipes multidisciplinares, governança e arquiteturas modernas em ambientes corporativos e regulados (ANAC, Ministério da Economia, BACEN).
         </p>
 
         <div class="hero-actions">
           <a href="#cases" class="btn btn-primary" data-i18n="hero_cta_cases">Explorar Estudos de Caso</a>
-          <!-- Substitua o href pelo link do seu CV em PDF hospedado no repositório -->
-          <a href="./cv-emerson-rodrigues.pdf" target="_blank" class="btn btn-secondary" data-i18n="hero_cta_cv">Baixar Currículo (PDF)</a>
-          <a href="https://linkedin.com" target="_blank" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="./CV_EMERSON_S_RODRIGUES.pdf" target="_blank" class="btn btn-secondary" data-i18n="hero_cta_cv">Baixar Currículo (PDF)</a>
+          <a href="https://linkedin.com/in/emersonrodrygues" target="_blank" class="btn btn-secondary">LinkedIn ↗</a>
         </div>
 
         <!-- METRICS BAR -->
         <div class="metrics-grid">
           <div class="metric-card">
-            <div class="metric-value">0 → 1</div>
-            <div class="metric-label" data-i18n="metric_1">Estruturação completa da área de Data Intelligence e governança</div>
+            <div class="metric-value">-80%</div>
+            <div class="metric-label" data-i18n="metric_1">Redução no fechamento gerencial com FP&A (de 15 para 3 dias)</div>
           </div>
           <div class="metric-card">
-            <div class="metric-value">-60%</div>
-            <div class="metric-label" data-i18n="metric_2">Redução no tempo de fechamento de relatórios gerenciais e FP&A</div>
+            <div class="metric-value">-70%</div>
+            <div class="metric-label" data-i18n="metric_2">Redução no tempo de processamento de pipelines na migração para Cloud</div>
           </div>
           <div class="metric-card">
-            <div class="metric-value">100%</div>
-            <div class="metric-label" data-i18n="metric_3">Pipelines automatizados em arquitetura Medallion (Single Source of Truth)</div>
+            <div class="metric-value">-90%</div>
+            <div class="metric-label" data-i18n="metric_3">Mitigação de falhas de integridade em indicadores críticos via Data Quality</div>
           </div>
           <div class="metric-card">
-            <div class="metric-value">+18 anos</div>
-            <div class="metric-label" data-i18n="metric_4">Trajetória sólida em Tecnologia, Liderança de Times e Estratégia de Dados</div>
+            <div class="metric-value">+R$ 500k</div>
+            <div class="metric-label" data-i18n="metric_4">Gestão de orçamento anual e liderança de equipe multidisciplinar</div>
           </div>
         </div>
       </div>
@@ -587,7 +689,7 @@
           <div class="section-kicker" data-i18n="cases_kicker">Portfólio de Impacto</div>
           <h2 class="section-title" data-i18n="cases_title">Estudos de Caso Executivos</h2>
           <p class="section-desc" data-i18n="cases_desc">
-            Projetos estruturados sob a ótica de negócio, arquitetura técnica e impacto mensurável. Dados sensíveis foram anonimizados por confidencialidade.
+            Iniciativas lideradas em ambientes corporativos e regulados, estruturadas sob a ótica de negócio, arquitetura e resultados auditáveis.
           </p>
         </div>
 
@@ -596,33 +698,33 @@
           <article class="case-card">
             <div class="case-top">
               <div>
-                <div class="case-domain" data-i18n="c1_domain">Transformação Organizacional & Governança</div>
-                <h3 class="case-title" data-i18n="c1_title">Estruturação da Área de Data Intelligence & Cultura Data-Driven</h3>
+                <div class="case-domain" data-i18n="c1_domain">Transformação Organizacional & Cultura Data-Driven</div>
+                <h3 class="case-title" data-i18n="c1_title">Estruturação da Área de Inteligência de Dados & Escala de Self-Service BI</h3>
               </div>
               <div class="case-tags">
-                <span class="tag">Liderança</span>
-                <span class="tag">Data Governance</span>
-                <span class="tag">KPIs Executivos</span>
-                <span class="tag">DataOps</span>
+                <span class="tag">Data Strategy</span>
+                <span class="tag">Scrum / CI/CD</span>
+                <span class="tag">Power BI Service</span>
+                <span class="tag">Data Literacy</span>
               </div>
             </div>
 
             <div class="cari-grid">
               <div class="cari-item">
                 <h4 data-i18n="label_context">Contexto</h4>
-                <p data-i18n="c1_context">Operação dependente de planilhas descentralizadas, divergência de números entre diretorias e ausência de processos formais de engenharia e qualidade de dados.</p>
+                <p data-i18n="c1_context">Necessidade de formalizar a área de Inteligência de Dados em operação corporativa de grande porte, superando processos manuais, silos de informação e baixa padronização de KPIs.</p>
               </div>
               <div class="cari-item">
                 <h4 data-i18n="label_arch">Arquitetura & Ação</h4>
-                <p data-i18n="c1_arch">Criação da área do zero com clara divisão entre Engenharia e Analytics. Implantação de rituais ágeis, catálogo oficial de indicadores, PDIs individuais e trilhas de capacitação.</p>
+                <p data-i18n="c1_arch">Estruturação da área do zero com processos ágeis (Scrum), versionamento e esteiras de CI/CD para dados. Criação de camada semântica padronizada, catálogo de KPIs e programas de Data Literacy.</p>
               </div>
               <div class="cari-item">
                 <h4 data-i18n="label_result">Entrega & Adoção</h4>
-                <p data-i18n="c1_result">Centralização das fontes críticas (ERP, RH, CRM) em um Data Warehouse corporativo com painéis executivos auditáveis para C-Level e gerências.</p>
+                <p data-i18n="c1_result">Expansão do Self-Service BI para 100% das diretorias e áreas de negócio, atingindo 68 usuários ativos mensais com autonomia analítica e governança.</p>
               </div>
               <div class="cari-item cari-impact">
                 <h4 data-i18n="label_impact">Impacto no Negócio</h4>
-                <p data-i18n="c1_impact">Eliminação de retrabalho manual na consolidação de metas, ganho de previsibilidade financeira e adoção diária de BI pela alta liderança.</p>
+                <p data-i18n="c1_impact">Aumento de 90% na capacidade de entrega de projetos analíticos e redução de 50% no retrabalho de consolidação de indicadores gerenciais.</p>
               </div>
             </div>
           </article>
@@ -631,33 +733,33 @@
           <article class="case-card">
             <div class="case-top">
               <div>
-                <div class="case-domain" data-i18n="c2_domain">Engenharia Cloud & FinOps</div>
-                <h3 class="case-title" data-i18n="c2_title">Pipeline Serverless & Arquitetura Medallion para Analytics Comercial</h3>
+                <div class="case-domain" data-i18n="c2_domain">Modernização Cloud, Engenharia & Data Quality</div>
+                <h3 class="case-title" data-i18n="c2_title">Migração On-Premises para Microsoft Fabric & Framework de Governança</h3>
               </div>
               <div class="case-tags">
-                <span class="tag">GCP / AWS</span>
-                <span class="tag">BigQuery</span>
-                <span class="tag">Dataform</span>
-                <span class="tag">Medallion Architecture</span>
+                <span class="tag">Microsoft Fabric</span>
+                <span class="tag">dbt & Git/GitHub</span>
+                <span class="tag">Airflow</span>
+                <span class="tag">Observabilidade & LGPD</span>
               </div>
             </div>
 
             <div class="cari-grid">
               <div class="cari-item">
                 <h4 data-i18n="label_context">Contexto</h4>
-                <p data-i18n="c2_context">Extrações manuais de CRM imobiliário/comercial que consumiam horas semanais da equipe e impediam análises históricas de conversão e funil.</p>
+                <p data-i18n="c2_context">Fluxos legados em arquitetura on-premises com gargalos de processamento e ausência de observabilidade automatizada sobre a integridade dos indicadores críticos.</p>
               </div>
               <div class="cari-item">
                 <h4 data-i18n="label_arch">Arquitetura & Ação</h4>
-                <p data-i18n="c2_arch">Desenho de ingestão automatizada via Cloud Functions para Object Storage, seguida de modelagem em camadas Bronze, Silver e Gold com testes de qualidade automatizados.</p>
+                <p data-i18n="c2_arch">Liderança da migração e padronização dos fluxos ETL/ELT de ambiente on-premises (Airflow) para Cloud (Microsoft Fabric), com transformações versionadas em dbt/Git e framework de Data Quality.</p>
               </div>
               <div class="cari-item">
                 <h4 data-i18n="label_result">Entrega & Adoção</h4>
-                <p data-i18n="c2_result">Arquitetura serverless de baixo custo operacional com histórico versionado de leads, imóveis e performance comercial em tempo quase real.</p>
+                <p data-i18n="c2_result">Orquestração automatizada em arquitetura Lakehouse/DW corporativo com catálogo de dados ativo, linhagem, controle de acesso LGPD e regras automatizadas de observabilidade.</p>
               </div>
               <div class="cari-item cari-impact">
                 <h4 data-i18n="label_impact">Impacto no Negócio</h4>
-                <p data-i18n="c2_impact">Custo de infraestrutura próximo a zero (FinOps), 100% de automação da ingestão e aumento da assertividade na alocação de verba comercial.</p>
+                <p data-i18n="c2_impact">Redução superior a 70% no tempo de processamento dos pipelines e mitigação de 90% das falhas de integridade em indicadores executivos.</p>
               </div>
             </div>
           </article>
@@ -666,33 +768,33 @@
           <article class="case-card">
             <div class="case-top">
               <div>
-                <div class="case-domain" data-i18n="c3_domain">XP&A, Inteligência Financeira & IA</div>
-                <h3 class="case-title" data-i18n="c3_title">Plataforma Analítica de Margem, DRE Gerencial & Agentes de IA</h3>
+                <div class="case-domain" data-i18n="c3_domain">Financial Analytics, FP&A & Setor Regulado</div>
+                <h3 class="case-title" data-i18n="c3_title">Aceleração do Fechamento Gerencial (FP&A) & Analytics em Alta Criticidade</h3>
               </div>
               <div class="case-tags">
-                <span class="tag">Power BI / DAX</span>
-                <span class="tag">Python</span>
-                <span class="tag">GenAI / RAG</span>
-                <span class="tag">FP&A</span>
+                <span class="tag">Financial Analytics</span>
+                <span class="tag">Star Schema</span>
+                <span class="tag">Power BI & DAX</span>
+                <span class="tag">Compliance / Auditoria</span>
               </div>
             </div>
 
             <div class="cari-grid">
               <div class="cari-item">
                 <h4 data-i18n="label_context">Contexto</h4>
-                <p data-i18n="c3_context">Dificuldade em cruzar custos operacionais, folha de pagamento e receitas por contrato para identificar erosão de margem em tempo hábil.</p>
+                <p data-i18n="c3_context">Ciclo longo de consolidação financeira (15 dias) para fechamento gerencial e necessidade histórica de entregas auditáveis em ambientes de alta regulação (ANAC e Ministério da Economia).</p>
               </div>
               <div class="cari-item">
                 <h4 data-i18n="label_arch">Arquitetura & Ação</h4>
-                <p data-i18n="c3_arch">Integração de dados contábeis e de RH (Senior HCM) em modelo estrela de alta performance, complementado por fluxos de IA para leitura documental e alertas.</p>
+                <p data-i18n="c3_arch">Integração de arquitetura dimensional (Star Schema), pipelines automatizados em SQL/Python, dashboards executivos em Power BI e modelos analíticos preditivos em parceria direta com FP&A.</p>
               </div>
               <div class="cari-item">
                 <h4 data-i18n="label_result">Entrega & Adoção</h4>
-                <p data-i18n="c3_result">Visão granular de rentabilidade por centro de custo e simuladores de cenário financeiro integrados à rotina de planejamento orçamentário.</p>
+                <p data-i18n="c3_result">Painéis executivos de margem, orçamento e políticas públicas operando sob padrões rigorosos de conformidade, auditoria e alinhamento a OKRs estratégicos.</p>
               </div>
               <div class="cari-item cari-impact">
                 <h4 data-i18n="label_impact">Impacto no Negócio</h4>
-                <p data-i18n="c3_impact">Identificação rápida de desvios orçamentários e aceleração da tomada de decisão executiva sobre precificação e alocação de recursos.</p>
+                <p data-i18n="c3_impact">Redução de 80% no tempo de fechamento gerencial (de 15 para 3 dias), elevando a velocidade e precisão das decisões da diretoria.</p>
               </div>
             </div>
           </article>
@@ -705,29 +807,103 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker" data-i18n="lead_kicker">Gestão & Estratégia</div>
-          <h2 class="section-title" data-i18n="lead_title">Pilares de Liderança em Dados</h2>
+          <h2 class="section-title" data-i18n="lead_title">Pilares de Liderança Executiva</h2>
           <p class="section-desc" data-i18n="lead_desc">
-            Tecnologia só gera retorno quando sustentada por processos claros, governança pragmática e times engajados.
+            Combinação de visão estratégica de negócios, rigor de governança e gestão humanizada de especialistas técnicos.
           </p>
         </div>
 
         <div class="pillars-grid">
           <div class="pillar-card">
             <div class="pillar-icon">01</div>
-            <h3 data-i18n="p1_title">Formação de Times de Alta Performance</h3>
-            <p data-i18n="p1_desc">Liderança multidisciplinar (Engenheiros e Analistas de Dados) com fronteiras claras de atuação, 1:1s estruturados, PDIs e cultura de autonomia com responsabilidade.</p>
+            <h3 data-i18n="p1_title">Liderança de Times & Orçamento</h3>
+            <p data-i18n="p1_desc">Recrutamento, formação e gestão direta de engenheiros e analistas de dados, administrando orçamento anual acima de R$ 500 mil (CAPEX/OPEX) com foco em entrega de OKRs executivos.</p>
           </div>
 
           <div class="pillar-card">
             <div class="pillar-icon">02</div>
-            <h3 data-i18n="p2_title">Governança Pragmática & Qualidade</h3>
-            <p data-i18n="p2_desc">Implementação de dicionário de dados, linhagem, controle de acesso (LGPD) e testes automatizados sem criar burocracia que trave a velocidade do negócio.</p>
+            <h3 data-i18n="p2_title">Governança, LGPD & Data Quality</h3>
+            <p data-i18n="p2_desc">Experiência comprovada em ambientes auditados e regulados (ANAC, Ministério da Economia, BACEN, Saúde), garantindo catálogo de dados, observabilidade e conformidade sem engessar o negócio.</p>
           </div>
 
           <div class="pillar-card">
             <div class="pillar-icon">03</div>
-            <h3 data-i18n="p3_title">Alinhamento Executivo & FinOps</h3>
-            <p data-i18n="p3_desc">Tradução de dores do C-Level em roadmaps priorizados por ROI, garantindo arquiteturas enxutas, escaláveis e financeiramente eficientes em nuvem.</p>
+            <h3 data-i18n="p3_title">Data Strategy & Cultura Data-Driven</h3>
+            <p data-i18n="p3_desc">Democratização do acesso à informação via Self-Service BI, programas de Data Literacy e alinhamento contínuo entre áreas de negócio, FP&A e alta liderança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE EXPERIENCE & EDUCATION -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="exp_kicker">Credenciais & Carreira</div>
+          <h2 class="section-title" data-i18n="exp_title">Trajetória Executiva & Formação</h2>
+        </div>
+
+        <div class="exp-grid">
+          <!-- TIMELINE -->
+          <div class="timeline-box">
+            <h3 class="box-heading" data-i18n="exp_box_title">Experiência de Liderança & Dados</h3>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t1_role">Gerente de Data Analytics — G4F Soluções Corporativas</div>
+              <div class="timeline-meta">01/2025 – 09/2026</div>
+              <p class="timeline-desc" data-i18n="t1_desc">Liderança da operação corporativa de Dados (5 especialistas, orçamento > R$ 500k/ano), migração para Microsoft Fabric (-70% tempo), Governança (-90% falhas) e parceria com FP&A (-80% fechamento).</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t2_role">Coordenador de Data Analytics — G4F Soluções Corporativas</div>
+              <div class="timeline-meta">08/2023 – 01/2025</div>
+              <p class="timeline-desc" data-i18n="t2_desc">Estruturação da área de Inteligência de Dados (+90% capacidade de entrega com Scrum e CI/CD) e expansão do Self-Service BI para 100% das diretorias (68 usuários ativos).</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t3_role">Analista de Dados Sênior — G4F Soluções Corporativas</div>
+              <div class="timeline-meta">09/2021 – 07/2023</div>
+              <p class="timeline-desc" data-i18n="t3_desc">Arquitetura dimensional (Star Schema) e redução de 50% no retrabalho de consolidação de indicadores gerenciais.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t4_role">Consultor & Analista de BI — Ministério da Economia & ANAC</div>
+              <div class="timeline-meta">07/2019 – 10/2021</div>
+              <p class="timeline-desc" data-i18n="t4_desc">Arquitetura de Data Warehouse, pipelines ETL/SQL e painéis executivos para 5 secretarias ministeriais e superintendência regulatória sob rigor de auditoria.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t5_role">Liderança de TI & Infraestrutura — Saúde, Mercado Imobiliário & BACEN</div>
+              <div class="timeline-meta">05/2008 – 06/2018</div>
+              <p class="timeline-desc" data-i18n="t5_desc">10 anos em gestão de TI, auditoria externa ITIL, redução de 45% em incidentes críticos hospitalares e redução de 30% nos custos de infraestrutura.</p>
+            </div>
+          </div>
+
+          <!-- EDUCATION & CERTIFICATIONS -->
+          <div class="edu-box">
+            <h3 class="box-heading" data-i18n="edu_box_title">Formação Executiva & Acadêmica</h3>
+
+            <div class="edu-item">
+              <div class="edu-title" data-i18n="edu1_title">Programa de Desenvolvimento de Dirigentes (PDD)</div>
+              <div class="edu-inst">FDC — Fundação Dom Cabral • 2025 – 2026</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-title" data-i18n="edu2_title">Especialização em Ciência de Dados e Big Data</div>
+              <div class="edu-inst">PUC Minas • 2021 – 2023</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-title" data-i18n="edu3_title">Bacharelado em Sistemas de Informação</div>
+              <div class="edu-inst">UPIS • 2010 – 2014</div>
+            </div>
+
+            <h3 class="box-heading" style="margin-top: 28px; margin-bottom: 12px;" data-i18n="cert_box_title">Certificações</h3>
+            <div class="cert-badges">
+              <span class="cert-badge">ITIL Foundation</span>
+              <span class="cert-badge">Scrum Foundation (SFPC)</span>
+              <span class="cert-badge">DevOps Essentials (DEPC)</span>
+            </div>
           </div>
         </div>
       </div>
@@ -738,49 +914,52 @@
       <div class="container">
         <div class="section-header">
           <div class="section-kicker" data-i18n="stack_kicker">Ecossistema Técnico</div>
-          <h2 class="section-title" data-i18n="stack_title">Arquitetura & Ferramentas por Camada</h2>
+          <h2 class="section-title" data-i18n="stack_title">Competências & Arquitetura por Camada</h2>
         </div>
 
         <div class="stack-grid">
           <div class="stack-box">
             <h3 data-i18n="s1_title">Cloud, Data Warehouse & Lakehouse</h3>
             <div class="stack-pills">
-              <span class="stack-pill">AWS (S3, Glue, Athena, Redshift)</span>
-              <span class="stack-pill">Google BigQuery</span>
               <span class="stack-pill">Microsoft Fabric</span>
-              <span class="stack-pill">PostgreSQL / SQL Server</span>
+              <span class="stack-pill">AWS</span>
+              <span class="stack-pill">Google Cloud (GCP)</span>
+              <span class="stack-pill">Data Warehouse & Lakehouse</span>
+              <span class="stack-pill">Modelagem Dimensional</span>
             </div>
           </div>
 
           <div class="stack-box">
             <h3 data-i18n="s2_title">Engenharia, ETL/ELT & Orquestração</h3>
             <div class="stack-pills">
+              <span class="stack-pill">SQL</span>
               <span class="stack-pill">Python</span>
-              <span class="stack-pill">SQL Avançado</span>
-              <span class="stack-pill">Dataform / dbt</span>
-              <span class="stack-pill">Apache Hop</span>
-              <span class="stack-pill">Mage</span>
-              <span class="stack-pill">Git / CI/CD</span>
+              <span class="stack-pill">dbt</span>
+              <span class="stack-pill">Apache Airflow</span>
+              <span class="stack-pill">Git & GitHub</span>
+              <span class="stack-pill">CI/CD para Dados</span>
             </div>
           </div>
 
           <div class="stack-box">
-            <h3 data-i18n="s3_title">Analytics, BI & Modelagem</h3>
+            <h3 data-i18n="s3_title">Analytics, BI & Domínios de Negócio</h3>
             <div class="stack-pills">
-              <span class="stack-pill">Power BI</span>
+              <span class="stack-pill">Power BI (Service & Report Server)</span>
               <span class="stack-pill">DAX & Power Query</span>
-              <span class="stack-pill">Modelagem Dimensional (Star Schema)</span>
-              <span class="stack-pill">Data Storytelling Executivo</span>
+              <span class="stack-pill">Financial Analytics (FP&A)</span>
+              <span class="stack-pill">People Analytics</span>
+              <span class="stack-pill">Self-Service BI & Storytelling</span>
             </div>
           </div>
 
           <div class="stack-box">
-            <h3 data-i18n="s4_title">IA Generativa, Automação & Gestão</h3>
+            <h3 data-i18n="s4_title">Governança, IA & Gestão Estratégica</h3>
             <div class="stack-pills">
-              <span class="stack-pill">Azure AI Foundry / Search</span>
-              <span class="stack-pill">Arquiteturas RAG</span>
-              <span class="stack-pill">Agentic AI / n8n</span>
-              <span class="stack-pill">Scrum / Kanban / DataOps</span>
+              <span class="stack-pill">Data Governance & Catálogo</span>
+              <span class="stack-pill">Data Quality & LGPD</span>
+              <span class="stack-pill">IA Generativa (LLMs / RAG)</span>
+              <span class="stack-pill">Machine Learning & MLOps</span>
+              <span class="stack-pill">OKRs & CAPEX/OPEX</span>
             </div>
           </div>
         </div>
@@ -794,18 +973,18 @@
       <div class="footer-cta">
         <div>
           <h2 data-i18n="footer_title">Vamos conversar sobre estratégia de dados?</h2>
-          <p data-i18n="footer_desc">Disponível para posições executivas (Gerente de Dados, Head de Dados) e projetos estratégicos.</p>
+          <p data-i18n="footer_desc">Brasília, DF • Disponível para posições executivas (Head de Dados, Gerente de Data Analytics) e projetos estratégicos.</p>
         </div>
         <div class="hero-actions" style="margin-bottom: 0;">
-          <a href="mailto:seuemail@dominio.com" class="btn btn-primary" data-i18n="footer_email">Enviar E-mail</a>
-          <a href="https://linkedin.com" target="_blank" class="btn btn-secondary">LinkedIn ↗</a>
-          <a href="https://github.com" target="_blank" class="btn btn-secondary">GitHub ↗</a>
+          <a href="mailto:emersonrodrygues@gmail.com" class="btn btn-primary" data-i18n="footer_email">emersonrodrygues@gmail.com</a>
+          <a href="https://linkedin.com/in/emersonrodrygues" target="_blank" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="./CV_EMERSON_S_RODRIGUES.pdf" target="_blank" class="btn btn-secondary" data-i18n="footer_cv">Currículo PDF ↗</a>
         </div>
       </div>
 
       <div class="footer-bottom">
         <span>© 2026 EMERSON S. RODRIGUES.</span>
-        <span data-i18n="footer_note">Arquitetura estática otimizada para GitHub Pages.</span>
+        <span data-i18n="footer_note">Head de Dados | Gerente de Data Analytics | Data Strategy Lead</span>
       </div>
     </div>
   </footer>
@@ -816,120 +995,160 @@
       pt: {
         nav_cases: "Cases Executivos",
         nav_leadership: "Liderança & Governança",
+        nav_exp: "Trajetória",
         nav_stack: "Arquitetura & Stack",
         nav_contact: "Contato",
-        hero_eyebrow: "Gerente de Dados & Analytics • Arquitetura Cloud & IA",
-        hero_title: "Transformando dados dispersos em <span>decisões executivas e escala operacional</span>.",
-        hero_subtitle: "Líder de Dados com experiência na estruturação de áreas de Data Intelligence do zero, conectando Engenharia de Dados, BI, FP&A e Inteligência Artificial para gerar eficiência financeira e cultura orientada a resultados.",
+        hero_eyebrow: "Head de Dados • Gerente de Data Analytics • Data Strategy Lead",
+        hero_title: "Estruturando e escalando operações de dados para <span>decisões executivas e eficiência operacional</span>.",
+        hero_subtitle: "Líder de dados com 19 anos de atuação em TI e 7 anos dedicados a Dados e Analytics — liderando equipes multidisciplinares, governança e arquiteturas modernas em ambientes corporativos e regulados (ANAC, Ministério da Economia, BACEN).",
         hero_cta_cases: "Explorar Estudos de Caso",
         hero_cta_cv: "Baixar Currículo (PDF)",
-        metric_1: "Estruturação completa da área de Data Intelligence e governança",
-        metric_2: "Redução no tempo de fechamento de relatórios gerenciais e FP&A",
-        metric_3: "Pipelines automatizados em arquitetura Medallion (Single Source of Truth)",
-        metric_4: "Trajetória sólida em Tecnologia, Liderança de Times e Estratégia de Dados",
+        metric_1: "Redução no fechamento gerencial com FP&A (de 15 para 3 dias)",
+        metric_2: "Redução no tempo de processamento de pipelines na migração para Cloud",
+        metric_3: "Mitigação de falhas de integridade em indicadores críticos via Data Quality",
+        metric_4: "Gestão de orçamento anual e liderança de equipe multidisciplinar",
         cases_kicker: "Portfólio de Impacto",
         cases_title: "Estudos de Caso Executivos",
-        cases_desc: "Projetos estruturados sob a ótica de negócio, arquitetura técnica e impacto mensurável. Dados sensíveis foram anonimizados por confidencialidade.",
+        cases_desc: "Iniciativas lideradas em ambientes corporativos e regulados, estruturadas sob a ótica de negócio, arquitetura e resultados auditáveis.",
         label_context: "Contexto",
         label_arch: "Arquitetura & Ação",
         label_result: "Entrega & Adoção",
         label_impact: "Impacto no Negócio",
-        c1_domain: "Transformação Organizacional & Governança",
-        c1_title: "Estruturação da Área de Data Intelligence & Cultura Data-Driven",
-        c1_context: "Operação dependente de planilhas descentralizadas, divergência de números entre diretorias e ausência de processos formais de engenharia e qualidade de dados.",
-        c1_arch: "Criação da área do zero com clara divisão entre Engenharia e Analytics. Implantação de rituais ágeis, catálogo oficial de indicadores, PDIs individuais e trilhas de capacitação.",
-        c1_result: "Centralização das fontes críticas (ERP, RH, CRM) em um Data Warehouse corporativo com painéis executivos auditáveis para C-Level e gerências.",
-        c1_impact: "Eliminação de retrabalho manual na consolidação de metas, ganho de previsibilidade financeira e adoção diária de BI pela alta liderança.",
-        c2_domain: "Engenharia Cloud & FinOps",
-        c2_title: "Pipeline Serverless & Arquitetura Medallion para Analytics Comercial",
-        c2_context: "Extrações manuais de CRM imobiliário/comercial que consumiam horas semanais da equipe e impediam análises históricas de conversão e funil.",
-        c2_arch: "Desenho de ingestão automatizada via Cloud Functions para Object Storage, seguida de modelagem em camadas Bronze, Silver e Gold com testes de qualidade automatizados.",
-        c2_result: "Arquitetura serverless de baixo custo operacional com histórico versionado de leads, imóveis e performance comercial em tempo quase real.",
-        c2_impact: "Custo de infraestrutura próximo a zero (FinOps), 100% de automação da ingestão e aumento da assertividade na alocação de verba comercial.",
-        c3_domain: "XP&A, Inteligência Financeira & IA",
-        c3_title: "Plataforma Analítica de Margem, DRE Gerencial & Agentes de IA",
-        c3_context: "Dificuldade em cruzar custos operacionais, folha de pagamento e receitas por contrato para identificar erosão de margem em tempo hábil.",
-        c3_arch: "Integração de dados contábeis e de RH (Senior HCM) em modelo estrela de alta performance, complementado por fluxos de IA para leitura documental e alertas.",
-        c3_result: "Visão granular de rentabilidade por centro de custo e simuladores de cenário financeiro integrados à rotina de planejamento orçamentário.",
-        c3_impact: "Identificação rápida de desvios orçamentários e aceleração da tomada de decisão executiva sobre precificação e alocação de recursos.",
+        c1_domain: "Transformação Organizacional & Cultura Data-Driven",
+        c1_title: "Estruturação da Área de Inteligência de Dados & Escala de Self-Service BI",
+        c1_context: "Necessidade de formalizar a área de Inteligência de Dados em operação corporativa de grande porte, superando processos manuais, silos de informação e baixa padronização de KPIs.",
+        c1_arch: "Estruturação da área do zero com processos ágeis (Scrum), versionamento e esteiras de CI/CD para dados. Criação de camada semântica padronizada, catálogo de KPIs e programas de Data Literacy.",
+        c1_result: "Expansão do Self-Service BI para 100% das diretorias e áreas de negócio, atingindo 68 usuários ativos mensais com autonomia analítica e governança.",
+        c1_impact: "Aumento de 90% na capacidade de entrega de projetos analíticos e redução de 50% no retrabalho de consolidação de indicadores gerenciais.",
+        c2_domain: "Modernização Cloud, Engenharia & Data Quality",
+        c2_title: "Migração On-Premises para Microsoft Fabric & Framework de Governança",
+        c2_context: "Fluxos legados em arquitetura on-premises com gargalos de processamento e ausência de observabilidade automatizada sobre a integridade dos indicadores críticos.",
+        c2_arch: "Liderança da migração e padronização dos fluxos ETL/ELT de ambiente on-premises (Airflow) para Cloud (Microsoft Fabric), com transformações versionadas em dbt/Git e framework de Data Quality.",
+        c2_result: "Orquestração automatizada em arquitetura Lakehouse/DW corporativo com catálogo de dados ativo, linhagem, controle de acesso LGPD e regras automatizadas de observabilidade.",
+        c2_impact: "Redução superior a 70% no tempo de processamento dos pipelines e mitigação de 90% das falhas de integridade em indicadores executivos.",
+        c3_domain: "Financial Analytics, FP&A & Setor Regulado",
+        c3_title: "Aceleração do Fechamento Gerencial (FP&A) & Analytics em Alta Criticidade",
+        c3_context: "Ciclo longo de consolidação financeira (15 dias) para fechamento gerencial e necessidade histórica de entregas auditáveis em ambientes de alta regulação (ANAC e Ministério da Economia).",
+        c3_arch: "Integração de arquitetura dimensional (Star Schema), pipelines automatizados em SQL/Python, dashboards executivos em Power BI e modelos analíticos preditivos em parceria direta com FP&A.",
+        c3_result: "Painéis executivos de margem, orçamento e políticas públicas operando sob padrões rigorosos de conformidade, auditoria e alinhamento a OKRs estratégicos.",
+        c3_impact: "Redução de 80% no tempo de fechamento gerencial (de 15 para 3 dias), elevando a velocidade e precisão das decisões da diretoria.",
         lead_kicker: "Gestão & Estratégia",
-        lead_title: "Pilares de Liderança em Dados",
-        lead_desc: "Tecnologia só gera retorno quando sustentada por processos claros, governança pragmática e times engajados.",
-        p1_title: "Formação de Times de Alta Performance",
-        p1_desc: "Liderança multidisciplinar (Engenheiros e Analistas de Dados) com fronteiras claras de atuação, 1:1s estruturados, PDIs e cultura de autonomia com responsabilidade.",
-        p2_title: "Governança Pragmática & Qualidade",
-        p2_desc: "Implementação de dicionário de dados, linhagem, controle de acesso (LGPD) e testes automatizados sem criar burocracia que trave a velocidade do negócio.",
-        p3_title: "Alinhamento Executivo & FinOps",
-        p3_desc: "Tradução de dores do C-Level em roadmaps priorizados por ROI, garantindo arquiteturas enxutas, escaláveis e financeiramente eficientes em nuvem.",
+        lead_title: "Pilares de Liderança Executiva",
+        lead_desc: "Combinação de visão estratégica de negócios, rigor de governança e gestão humanizada de especialistas técnicos.",
+        p1_title: "Liderança de Times & Orçamento",
+        p1_desc: "Recrutamento, formação e gestão direta de engenheiros e analistas de dados, administrando orçamento anual acima de R$ 500 mil (CAPEX/OPEX) com foco em entrega de OKRs executivos.",
+        p2_title: "Governança, LGPD & Data Quality",
+        p2_desc: "Experiência comprovada em ambientes auditados e regulados (ANAC, Ministério da Economia, BACEN, Saúde), garantindo catálogo de dados, observabilidade e conformidade sem engessar o negócio.",
+        p3_title: "Data Strategy & Cultura Data-Driven",
+        p3_desc: "Democratização do acesso à informação via Self-Service BI, programas de Data Literacy e alinhamento contínuo entre áreas de negócio, FP&A e alta liderança.",
+        exp_kicker: "Credenciais & Carreira",
+        exp_title: "Trajetória Executiva & Formação",
+        exp_box_title: "Experiência de Liderança & Dados",
+        t1_role: "Gerente de Data Analytics — G4F Soluções Corporativas",
+        t1_desc: "Liderança da operação corporativa de Dados (5 especialistas, orçamento > R$ 500k/ano), migração para Microsoft Fabric (-70% tempo), Governança (-90% falhas) e parceria com FP&A (-80% fechamento).",
+        t2_role: "Coordenador de Data Analytics — G4F Soluções Corporativas",
+        t2_desc: "Estruturação da área de Inteligência de Dados (+90% capacidade de entrega com Scrum e CI/CD) e expansão do Self-Service BI para 100% das diretorias (68 usuários ativos).",
+        t3_role: "Analista de Dados Sênior — G4F Soluções Corporativas",
+        t3_desc: "Arquitetura dimensional (Star Schema) e redução de 50% no retrabalho de consolidação de indicadores gerenciais.",
+        t4_role: "Consultor & Analista de BI — Ministério da Economia & ANAC",
+        t4_desc: "Arquitetura de Data Warehouse, pipelines ETL/SQL e painéis executivos para 5 secretarias ministeriais e superintendência regulatória sob rigor de auditoria.",
+        t5_role: "Liderança de TI & Infraestrutura — Saúde, Mercado Imobiliário & BACEN",
+        t5_desc: "10 anos em gestão de TI, auditoria externa ITIL, redução de 45% em incidentes críticos hospitalares e redução de 30% nos custos de infraestrutura.",
+        edu_box_title: "Formação Executiva & Acadêmica",
+        edu1_title: "Programa de Desenvolvimento de Dirigentes (PDD)",
+        edu2_title: "Especialização em Ciência de Dados e Big Data",
+        edu3_title: "Bacharelado em Sistemas de Informação",
+        cert_box_title: "Certificações",
         stack_kicker: "Ecossistema Técnico",
-        stack_title: "Arquitetura & Ferramentas por Camada",
+        stack_title: "Competências & Arquitetura por Camada",
         s1_title: "Cloud, Data Warehouse & Lakehouse",
         s2_title: "Engenharia, ETL/ELT & Orquestração",
-        s3_title: "Analytics, BI & Modelagem",
-        s4_title: "IA Generativa, Automação & Gestão",
+        s3_title: "Analytics, BI & Domínios de Negócio",
+        s4_title: "Governança, IA & Gestão Estratégica",
         footer_title: "Vamos conversar sobre estratégia de dados?",
-        footer_desc: "Disponível para posições executivas (Gerente de Dados, Head de Dados) e projetos estratégicos.",
-        footer_email: "Enviar E-mail",
-        footer_note: "Arquitetura estática otimizada para GitHub Pages."
+        footer_desc: "Brasília, DF • Disponível para posições executivas (Head de Dados, Gerente de Data Analytics) e projetos estratégicos.",
+        footer_email: "emersonrodrygues@gmail.com",
+        footer_cv: "Currículo PDF ↗",
+        footer_note: "Head de Dados | Gerente de Data Analytics | Data Strategy Lead"
       },
       en: {
         nav_cases: "Executive Cases",
         nav_leadership: "Leadership & Governance",
+        nav_exp: "Career & Education",
         nav_stack: "Architecture & Stack",
         nav_contact: "Contact",
-        hero_eyebrow: "Data & Analytics Manager • Cloud Architecture & AI",
-        hero_title: "Turning fragmented data into <span>executive decisions and operational scale</span>.",
-        hero_subtitle: "Data Leader experienced in building Data Intelligence departments from scratch, bridging Data Engineering, BI, FP&A, and Artificial Intelligence to drive financial efficiency and data-driven culture.",
+        hero_eyebrow: "Head of Data • Data Analytics Manager • Data Strategy Lead",
+        hero_title: "Building and scaling data operations for <span>executive decisions and operational efficiency</span>.",
+        hero_subtitle: "Data Leader with 19 years in IT and 7 years dedicated to Data & Analytics — leading multidisciplinary teams, governance, and modern architectures across corporate and regulated environments (ANAC, Ministry of Economy, Central Bank of Brazil).",
         hero_cta_cases: "Explore Case Studies",
         hero_cta_cv: "Download Resume (PDF)",
-        metric_1: "End-to-end buildout of Data Intelligence department & governance",
-        metric_2: "Reduction in management reporting & FP&A closing cycles",
-        metric_3: "Automated pipelines under Medallion Architecture (Single Source of Truth)",
-        metric_4: "Proven track record in IT, Team Leadership & Data Strategy",
+        metric_1: "Reduction in management closing cycles with FP&A (from 15 to 3 days)",
+        metric_2: "Reduction in pipeline processing time during Cloud migration",
+        metric_3: "Mitigation of integrity failures in critical KPIs via Data Quality",
+        metric_4: "Annual budget management and leadership of multidisciplinary team",
         cases_kicker: "Impact Portfolio",
         cases_title: "Executive Case Studies",
-        cases_desc: "Projects structured around business context, technical architecture, and measurable outcomes. Sensitive figures have been anonymized for confidentiality.",
+        cases_desc: "Initiatives led across corporate and regulated sectors, structured around business context, architecture, and auditable outcomes.",
         label_context: "Context",
         label_arch: "Architecture & Action",
         label_result: "Delivery & Adoption",
         label_impact: "Business Impact",
-        c1_domain: "Organizational Transformation & Governance",
-        c1_title: "Building a Data Intelligence Area & Data-Driven Culture from Scratch",
-        c1_context: "Operations reliant on siloed spreadsheets, conflicting metrics across departments, and lack of formal data engineering and quality processes.",
-        c1_arch: "Built the department from 0 to 1 with clear boundaries between Data Engineering and Analytics. Implemented agile rituals, official KPI catalog, IDPs, and upskilling tracks.",
-        c1_result: "Centralized critical sources (ERP, HR, CRM) into a corporate Data Warehouse powering auditable executive dashboards for C-Level and management.",
-        c1_impact: "Eliminated manual rework in KPI consolidation, increased financial predictability, and established daily BI adoption by senior leadership.",
-        c2_domain: "Cloud Engineering & FinOps",
-        c2_title: "Serverless Pipeline & Medallion Architecture for Commercial Analytics",
-        c2_context: "Manual real estate/commercial CRM exports consuming weekly team hours and preventing historical funnel and conversion analytics.",
-        c2_arch: "Designed automated ingestion via Cloud Functions into Object Storage, followed by Bronze, Silver, and Gold modeling layers with automated quality checks.",
-        c2_result: "Low-cost serverless architecture delivering versioned historical tracking of leads, inventory, and sales performance in near real-time.",
-        c2_impact: "Near-zero infrastructure cost (FinOps), 100% ingestion automation, and sharper commercial budget allocation.",
-        c3_domain: "XP&A, Financial Intelligence & AI",
-        c3_title: "Margin Analytics Platform, Managerial P&L & AI Agents",
-        c3_context: "Difficulty cross-referencing operational costs, payroll, and contract revenues to detect margin erosion in time.",
-        c3_arch: "Integrated accounting and HR data (Senior HCM) into a high-performance star schema, augmented by AI workflows for document parsing and alerts.",
-        c3_result: "Granular profitability visibility by cost center and financial scenario simulators embedded into the budgeting routine.",
-        c3_impact: "Rapid detection of budget variances and faster executive decision-making on pricing and resource allocation.",
+        c1_domain: "Organizational Transformation & Data-Driven Culture",
+        c1_title: "Establishing the Data Intelligence Area & Scaling Self-Service BI",
+        c1_context: "Need to formalize the Data Intelligence department within a large corporate operation, overcoming manual workflows, data silos, and inconsistent KPI definitions.",
+        c1_arch: "Built the department from scratch with agile workflows (Scrum), version control, and CI/CD pipelines for data. Created a standardized semantic layer, KPI catalog, and Data Literacy programs.",
+        c1_result: "Expanded Self-Service BI to 100% of business units and executive boards, reaching 68 monthly active users with governed analytical autonomy.",
+        c1_impact: "90% increase in analytical project delivery capacity and 50% reduction in manual rework for management reporting.",
+        c2_domain: "Cloud Modernization, Engineering & Data Quality",
+        c2_title: "On-Premises to Microsoft Fabric Migration & Governance Framework",
+        c2_context: "Legacy on-premises pipelines suffering from processing bottlenecks and lacking automated observability over critical business indicators.",
+        c2_arch: "Led the migration and standardization of ETL/ELT workflows from on-premises (Airflow) to Cloud (Microsoft Fabric), featuring dbt/Git versioned transformations and a Data Quality framework.",
+        c2_result: "Automated orchestration on a corporate Lakehouse/DW architecture with an active data catalog, lineage, LGPD access controls, and automated observability rules.",
+        c2_impact: "Over 70% reduction in pipeline processing time and 90% mitigation of integrity failures across executive KPIs.",
+        c3_domain: "Financial Analytics, FP&A & Regulated Sector",
+        c3_title: "Accelerating Managerial Closing (FP&A) & High-Criticality Analytics",
+        c3_context: "Lengthy 15-day financial consolidation cycle for management closing alongside historical mandates for auditable analytics in regulated government agencies (ANAC & Ministry of Economy).",
+        c3_arch: "Integrated dimensional modeling (Star Schema), automated SQL/Python pipelines, executive Power BI dashboards, and predictive analytics in close partnership with FP&A.",
+        c3_result: "Executive dashboards tracking margin, budgets, and public policies under strict compliance, auditability, and strategic OKR alignment.",
+        c3_impact: "80% reduction in management closing cycle (from 15 to 3 days), significantly accelerating executive decision-making.",
         lead_kicker: "Management & Strategy",
-        lead_title: "Data Leadership Pillars",
-        lead_desc: "Technology only delivers ROI when backed by clear processes, pragmatic governance, and empowered teams.",
-        p1_title: "High-Performance Team Building",
-        p1_desc: "Multidisciplinary leadership (Data Engineers & Analysts) with clear role boundaries, structured 1:1s, IDPs, and a culture of accountable autonomy.",
-        p2_title: "Pragmatic Governance & Quality",
-        p2_desc: "Implementation of data dictionaries, lineage, access control (LGPD/GDPR), and automated testing without creating bureaucracy that slows business speed.",
-        p3_title: "Executive Alignment & FinOps",
-        p3_desc: "Translating C-Level pain points into ROI-prioritized roadmaps, ensuring lean, scalable, and cost-efficient cloud architectures.",
+        lead_title: "Executive Leadership Pillars",
+        lead_desc: "Combining strategic business acumen, governance rigor, and people-centered leadership of technical specialists.",
+        p1_title: "Team & Budget Leadership",
+        p1_desc: "Recruiting, mentoring, and managing data engineers and analysts while overseeing an annual budget exceeding BRL 500k (CAPEX/OPEX) aligned with executive OKRs.",
+        p2_title: "Governance, LGPD & Data Quality",
+        p2_desc: "Proven track record in audited and regulated environments (ANAC, Ministry of Economy, BACEN, Healthcare), ensuring data catalogs, observability, and compliance without slowing delivery.",
+        p3_title: "Data Strategy & Data-Driven Culture",
+        p3_desc: "Democratizing data access through Self-Service BI, Data Literacy initiatives, and continuous alignment across business units, FP&A, and C-Level leadership.",
+        exp_kicker: "Credentials & Career",
+        exp_title: "Executive Career & Education",
+        exp_box_title: "Leadership & Data Experience",
+        t1_role: "Data Analytics Manager — G4F Soluções Corporativas",
+        t1_desc: "Led corporate Data operations (5 specialists, >BRL 500k/yr budget), Microsoft Fabric migration (-70% runtime), Data Governance (-90% failures), and FP&A partnership (-80% closing cycle).",
+        t2_role: "Data Analytics Coordinator — G4F Soluções Corporativas",
+        t2_desc: "Built the Data Intelligence area (+90% delivery capacity via Scrum & CI/CD) and scaled Self-Service BI to 100% of executive boards (68 monthly active users).",
+        t3_role: "Senior Data Analyst — G4F Soluções Corporativas",
+        t3_desc: "Designed dimensional models (Star Schema) and reduced management KPI consolidation rework by 50%.",
+        t4_role: "Senior BI Consultant & Analyst — Ministry of Economy & ANAC",
+        t4_desc: "Architected Data Warehouses, ETL/SQL pipelines, and executive dashboards for 5 ministerial secretariats and aviation regulatory divisions under strict audit standards.",
+        t5_role: "IT Leadership & Infrastructure — Healthcare, Real Estate & BACEN",
+        t5_desc: "10 years in IT management, ITIL external audits, 45% reduction in critical hospital incidents, and 30% infrastructure cost savings.",
+        edu_box_title: "Executive & Academic Education",
+        edu1_title: "Executive Development Program (PDD)",
+        edu2_title: "Postgraduate Degree in Data Science & Big Data",
+        edu3_title: "B.Sc. in Information Systems",
+        cert_box_title: "Certifications",
         stack_kicker: "Technical Ecosystem",
-        stack_title: "Architecture & Tools by Layer",
+        stack_title: "Capabilities & Architecture by Layer",
         s1_title: "Cloud, Data Warehouse & Lakehouse",
         s2_title: "Engineering, ETL/ELT & Orchestration",
-        s3_title: "Analytics, BI & Modeling",
-        s4_title: "Generative AI, Automation & Management",
+        s3_title: "Analytics, BI & Business Domains",
+        s4_title: "Governance, AI & Strategic Management",
         footer_title: "Let's discuss data strategy?",
-        footer_desc: "Open to executive roles (Data Manager, Head of Data) and strategic advisory projects.",
-        footer_email: "Send Email",
-        footer_note: "Static architecture optimized for GitHub Pages."
+        footer_desc: "Brasília, Brazil • Available for executive leadership roles (Head of Data, Data Analytics Manager) and strategic advisory.",
+        footer_email: "emersonrodrygues@gmail.com",
+        footer_cv: "Resume PDF ↗",
+        footer_note: "Head of Data | Data Analytics Manager | Data Strategy Lead"
       }
     };
 
@@ -958,7 +1177,6 @@
       });
     });
 
-    // Load saved preference or default to PT
     const savedLang = localStorage.getItem('portfolio_lang') || 'pt';
     setLanguage(savedLang);
   </script>
