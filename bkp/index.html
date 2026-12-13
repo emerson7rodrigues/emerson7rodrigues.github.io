@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emerson S. Rodrigues | Head de Dados & Gerente de Data Analytics</title>
+  <meta name="description" content="Portfólio Executivo de Emerson S. Rodrigues — Head de Dados, Gerente de Data Analytics e Data Strategy Lead. Arquitetura Cloud (Microsoft Fabric/AWS), Governança e Cultura Data-Driven." />
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-secondary: #111827;
+      --bg-card: #161f33;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-highlight: rgba(56, 189, 248, 0.35);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --accent-primary: #38bdf8;
+      --accent-secondary: #818cf8;
+      --accent-glow: rgba(56, 189, 248, 0.14);
+      --success: #34d399;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .brand, .hero-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= NAVBAR ================= */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 15, 25, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 0.96rem;
+      letter-spacing: 0.04em;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+      box-shadow: 0 0 12px var(--accent-primary);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 6px 0;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text-primary);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--accent-primary);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .lang-btn.active {
+      background: var(--accent-primary);
+      color: #0b0f19;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      padding: 76px 0 68px;
+      background: radial-gradient(circle at 80% 10%, rgba(56, 189, 248, 0.08), transparent 45%),
+                  radial-gradient(circle at 15% 40%, rgba(129, 140, 248, 0.06), transparent 40%);
+    }
+
+    .hero-name {
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent-primary);
+      background: var(--accent-glow);
+      border: 1px solid var(--border-highlight);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.95rem, 4.2vw, 2.95rem);
+      font-weight: 800;
+      line-height: 1.18;
+      max-width: 840px;
+      margin-bottom: 20px;
+      color: var(--text-primary);
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 740px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 48px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 12px 22px;
+      border-radius: 10px;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: #0b0f19;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-highlight);
+      background: #1e293b;
+    }
+
+    /* ================= METRICS BAR ================= */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .metric-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .metric-value {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .metric-label {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* ================= SECTIONS GENERAL ================= */
+    section {
+      padding: 76px 0;
+      border-top: 1px solid var(--border-subtle);
+      scroll-margin-top: 70px;
+    }
+
+    .section-header {
+      margin-bottom: 40px;
+      max-width: 720px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-primary);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* ================= ABOUT / RESUMO EXECUTIVO ================= */
+    .about-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .about-profile-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .about-avatar {
+      width: 148px;
+      height: 148px;
+      min-width: 148px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--bg-card);
+      border: 3px solid var(--bg-primary);
+      box-shadow: 0 0 0 2px var(--border-highlight), 0 10px 24px rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+    }
+
+    .avatar-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-glow);
+      color: var(--accent-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.8rem;
+    }
+
+    .about-text p {
+      font-size: 0.98rem;
+      color: var(--text-secondary);
+      line-height: 1.78;
+      margin-bottom: 16px;
+    }
+
+    .about-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .about-text strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .about-highlights {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+    }
+
+    .about-highlights h3 {
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent-primary);
+      margin-bottom: 16px;
+    }
+
+    .about-highlights ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .about-highlights li {
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+      padding-left: 18px;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .about-highlights li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--success);
+      font-weight: 700;
+    }
+
+    /* ================= CASE STUDIES (C-A-R-I) ================= */
+    .cases-list {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .case-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      transition: var(--transition);
+    }
+
+    .case-card:hover {
+      border-color: var(--border-highlight);
+    }
+
+    .case-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .case-domain {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .case-title {
+      font-size: 1.32rem;
+      font-weight: 700;
+    }
+
+    .case-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .cari-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .cari-item h4 {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      margin-bottom: 6px;
+    }
+
+    .cari-item p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    .cari-impact {
+      background: rgba(52, 211, 153, 0.06);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+
+    .cari-impact h4 {
+      color: var(--success);
+    }
+
+    /* ================= LEADERSHIP & GOVERNANCE ================= */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .pillar-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px;
+    }
+
+    .pillar-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-glow);
+      border: 1px solid var(--border-highlight);
+      color: var(--accent-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 10px;
+    }
+
+    .pillar-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* ================= EXECUTIVE TIMELINE & EDUCATION ================= */
+    .exp-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 28px;
+    }
+
+    .timeline-box, .edu-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+    }
+
+    .box-heading {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-left: 20px;
+      padding-bottom: 22px;
+      border-left: 2px solid var(--border-highlight);
+    }
+
+    .timeline-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-primary);
+    }
+
+    .timeline-role {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-primary);
+    }
+
+    .timeline-meta {
+      font-size: 0.82rem;
+      color: var(--accent-primary);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .timeline-desc {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .edu-item {
+      padding-bottom: 18px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .edu-item:last-of-type {
+      border-bottom: none;
+      margin-bottom: 22px;
+      padding-bottom: 0;
+    }
+
+    .edu-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    .edu-inst {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .cert-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .cert-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-primary);
+      background: var(--accent-glow);
+      border: 1px solid var(--border-highlight);
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    /* ================= TECH STACK BY LAYER ================= */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .stack-box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .stack-box h3 {
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+    }
+
+    .stack-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .stack-pill {
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-subtle);
+    }
+
+    /* ================= TECHNICAL PORTFOLIO CALLOUT (GITHUB) ================= */
+    .github-callout {
+      margin-top: 28px;
+      background: linear-gradient(135deg, rgba(22, 31, 51, 0.95) 0%, rgba(17, 24, 39, 0.95) 100%);
+      border: 1px solid var(--border-highlight);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .github-callout-info {
+      max-width: 660px;
+    }
+
+    .github-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-primary);
+      margin-bottom: 8px;
+    }
+
+    .github-callout-info h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .github-callout-info p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* ================= FOOTER / CTA ================= */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 64px 0 48px;
+      background: var(--bg-secondary);
+    }
+
+    .footer-cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .footer-cta h2 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .footer-cta p {
+      color: var(--text-secondary);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .about-card {
+        grid-template-columns: 1fr;
+      }
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pillars-grid,
+      .exp-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+      }
+      .about-card,
+      .case-card,
+      .github-callout {
+        padding: 24px;
+      }
+      .about-profile-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: left;
+      }
+      .about-avatar {
+        width: 132px;
+        height: 132px;
+        min-width: 132px;
+      }
+      .cari-grid,
+      .stack-grid,
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding: 56px 0 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        EMERSON S. RODRIGUES
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#about" data-i18n="nav_about">Sobre</a>
+        <a href="#cases" data-i18n="nav_cases">Cases Executivos</a>
+        <a href="#leadership" data-i18n="nav_leadership">Liderança Executiva</a>
+        <a href="#experience" data-i18n="nav_exp">Trajetória & Formação</a>
+        <a href="#stack" data-i18n="nav_stack">Competências & Stack</a>
+        <a href="#contact" data-i18n="nav_contact">Contato</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Seletor de idioma">
+        <button class="lang-btn active" data-lang="pt">PT</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero" style="border-top: none;">
+      <div class="container">
+        <div class="hero-name">EMERSON S. RODRIGUES</div>
+        <div class="eyebrow" data-i18n="hero_eyebrow">Head de Dados • Gerente de Data Analytics • Data Strategy Lead</div>
+        <h1 data-i18n="hero_title">
+          Estruturando e escalando operações de dados para <span>decisões executivas e eficiência operacional</span>.
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          Líder de dados com 19 anos de atuação em TI e 7 anos dedicados a Dados e Analytics — liderando equipes multidisciplinares, governança e arquiteturas modernas em ambientes corporativos e regulados (ANAC, Ministério da Economia, BACEN).
+        </p>
+
+        <div class="hero-actions">
+          <a href="#cases" class="btn btn-primary" data-i18n="hero_cta_cases">Explorar Estudos de Caso</a>
+          <a href="./CV_EMERSON_S_RODRIGUES.pdf" target="_blank" class="btn btn-secondary" data-i18n="hero_cta_cv">Baixar Currículo </a>
+          <a href="https://linkedin.com/in/emersonrodrygues" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+        </div>
+
+        <!-- METRICS BAR -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-value">-80%</div>
+            <div class="metric-label" data-i18n="metric_1">Redução no fechamento gerencial com FP&A (de 15 para 3 dias)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">-70%</div>
+            <div class="metric-label" data-i18n="metric_2">Redução no tempo de processamento de pipelines na migração para Cloud</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">-90%</div>
+            <div class="metric-label" data-i18n="metric_3">Mitigação de falhas de integridade em indicadores críticos via Data Quality</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">+R$ 500k</div>
+            <div class="metric-label" data-i18n="metric_4">Gestão de orçamento anual e liderança de equipe multidisciplinar</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / RESUMO EXECUTIVO -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="about_kicker">Resumo Executivo</div>
+          <h2 class="section-title" data-i18n="about_title">Quem sou</h2>
+        </div>
+
+        <div class="about-card">
+          <div class="about-profile-header">
+            <!-- AVATAR CIRCULAR ESTILO LINKEDIN -->
+            <div class="about-avatar">
+              <img src="./perfil.jpeg" alt="Foto de Emerson S. Rodrigues" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="avatar-fallback" aria-hidden="true">ESR</div>
+            </div>
+
+            <div class="about-text">
+              <p data-i18n="about_p1">
+                Líder de dados com <strong>19 anos atuando em TI</strong>, <strong>7 anos na área de dados</strong>, dos quais mais de <strong>3 anos à frente de equipes</strong>, estruturando e escalando operações de dados em ambientes corporativos e regulados (ANAC, Ministério da Economia).
+              </p>
+              <p data-i18n="about_p2">
+                Atuação ponta a ponta em <strong>estratégia de dados</strong>, <strong>arquiteturas (Cloud e On-premises)</strong>, <strong>engenharia (SQL, Python, ETL/ELT)</strong>, <strong>governança (LGPD, Data Quality, Catálogo de Dados)</strong> e <strong>analytics (Power BI)</strong>, com foco em eficiência operacional, tomada de decisão baseada em dados e promoção de cultura data-driven.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-highlights">
+            <h3 data-i18n="about_highlights_title">Principais Resultados</h3>
+            <ul>
+              <li data-i18n="about_r1">Estruturação da área de dados do zero;</li>
+              <li data-i18n="about_r2">Redução de mais de 70% no tempo de processamento de pipelines;</li>
+              <li data-i18n="about_r3">Redução de 90% das falhas de integridade em indicadores críticos;</li>
+              <li data-i18n="about_r4">Em parceria com o time de FP&A, redução de 80% no tempo de fechamento gerencial (de 15 para 3 dias);</li>
+              <li data-i18n="about_r5">Gestão de equipe multidisciplinar com orçamento anual acima de R$ 500 mil;</li>
+              <li data-i18n="about_r6">Alinhamento de OKRs analíticos à estratégia executiva.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES (C-A-R-I FRAMEWORK) -->
+    <section id="cases">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="cases_kicker">Portfólio de Impacto</div>
+          <h2 class="section-title" data-i18n="cases_title">Cases Executivos</h2>
+          <p class="section-desc" data-i18n="cases_desc">
+            Iniciativas lideradas em ambientes corporativos e regulados, estruturadas sob a ótica de negócio, arquitetura e resultados auditáveis.
+          </p>
+        </div>
+
+        <div class="cases-list">
+          <!-- CASE 1 -->
+          <article class="case-card">
+            <div class="case-top">
+              <div>
+                <div class="case-domain" data-i18n="c1_domain">Transformação Organizacional & Cultura Data-Driven</div>
+                <h3 class="case-title" data-i18n="c1_title">Estruturação da Área de Inteligência de Dados & Escala de Self-Service BI</h3>
+              </div>
+              <div class="case-tags">
+                <span class="tag">Data Strategy</span>
+                <span class="tag">Scrum / CI/CD</span>
+                <span class="tag">Power BI Service</span>
+                <span class="tag">Data Literacy</span>
+              </div>
+            </div>
+
+            <div class="cari-grid">
+              <div class="cari-item">
+                <h4 data-i18n="label_context">Contexto</h4>
+                <p data-i18n="c1_context">Necessidade de formalizar a área de Inteligência de Dados em operação corporativa de grande porte, superando processos manuais, silos de informação e baixa padronização de KPIs.</p>
+              </div>
+              <div class="cari-item">
+                <h4 data-i18n="label_arch">Arquitetura & Ação</h4>
+                <p data-i18n="c1_arch">Estruturação da área do zero com processos ágeis (Scrum), versionamento e esteiras de CI/CD para dados. Criação de camada semântica padronizada, catálogo de KPIs e programas de Data Literacy.</p>
+              </div>
+              <div class="cari-item">
+                <h4 data-i18n="label_result">Entrega & Adoção</h4>
+                <p data-i18n="c1_result">Expansão do Self-Service BI para 100% das diretorias e áreas de negócio, atingindo 68 usuários ativos mensais com autonomia analítica e governança.</p>
+              </div>
+              <div class="cari-item cari-impact">
+                <h4 data-i18n="label_impact">Impacto no Negócio</h4>
+                <p data-i18n="c1_impact">Aumento de 90% na capacidade de entrega de projetos analíticos e redução de 50% no retrabalho de consolidação de indicadores gerenciais.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 2 -->
+          <article class="case-card">
+            <div class="case-top">
+              <div>
+                <div class="case-domain" data-i18n="c2_domain">Modernização Cloud, Engenharia & Data Quality</div>
+                <h3 class="case-title" data-i18n="c2_title">Migração On-Premises para Microsoft Fabric & Framework de Governança</h3>
+              </div>
+              <div class="case-tags">
+                <span class="tag">Microsoft Fabric</span>
+                <span class="tag">dbt & Git/GitHub</span>
+                <span class="tag">Airflow</span>
+                <span class="tag">Observabilidade & LGPD</span>
+              </div>
+            </div>
+
+            <div class="cari-grid">
+              <div class="cari-item">
+                <h4 data-i18n="label_context">Contexto</h4>
+                <p data-i18n="c2_context">Fluxos legados em arquitetura on-premises com gargalos de processamento e ausência de observabilidade automatizada sobre a integridade dos indicadores críticos.</p>
+              </div>
+              <div class="cari-item">
+                <h4 data-i18n="label_arch">Arquitetura & Ação</h4>
+                <p data-i18n="c2_arch">Liderança da migração e padronização dos fluxos ETL/ELT de ambiente on-premises (Airflow) para Cloud (Microsoft Fabric), com transformações versionadas em dbt/Git e framework de Data Quality.</p>
+              </div>
+              <div class="cari-item">
+                <h4 data-i18n="label_result">Entrega & Adoção</h4>
+                <p data-i18n="c2_result">Orquestração automatizada em arquitetura Lakehouse/DW corporativo com catálogo de dados ativo, linhagem, controle de acesso LGPD e regras automatizadas de observabilidade.</p>
+              </div>
+              <div class="cari-item cari-impact">
+                <h4 data-i18n="label_impact">Impacto no Negócio</h4>
+                <p data-i18n="c2_impact">Redução superior a 70% no tempo de processamento dos pipelines e mitigação de 90% das falhas de integridade em indicadores executivos.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 3 -->
+          <article class="case-card">
+            <div class="case-top">
+              <div>
+                <div class="case-domain" data-i18n="c3_domain">Financial Analytics, FP&A & Setor Regulado</div>
+                <h3 class="case-title" data-i18n="c3_title">Aceleração do Fechamento Gerencial (FP&A) & Analytics em Alta Criticidade</h3>
+              </div>
+              <div class="case-tags">
+                <span class="tag">Financial Analytics</span>
+                <span class="tag">Star Schema</span>
+                <span class="tag">Power BI & DAX</span>
+                <span class="tag">Compliance / Auditoria</span>
+              </div>
+            </div>
+
+            <div class="cari-grid">
+              <div class="cari-item">
+                <h4 data-i18n="label_context">Contexto</h4>
+                <p data-i18n="c3_context">Ciclo longo de consolidação financeira (15 dias) para fechamento gerencial e necessidade histórica de entregas auditáveis em ambientes de alta regulação (ANAC e Ministério da Economia).</p>
+              </div>
+              <div class="cari-item">
+                <h4 data-i18n="label_arch">Arquitetura & Ação</h4>
+                <p data-i18n="c3_arch">Integração de arquitetura dimensional (Star Schema), pipelines automatizados em SQL/Python, dashboards executivos em Power BI e modelos analíticos preditivos em parceria direta com FP&A.</p>
+              </div>
+              <div class="cari-item">
+                <h4 data-i18n="label_result">Entrega & Adoção</h4>
+                <p data-i18n="c3_result">Painéis executivos de margem, orçamento e políticas públicas operando sob padrões rigorosos de conformidade, auditoria e alinhamento a OKRs estratégicos.</p>
+              </div>
+              <div class="cari-item cari-impact">
+                <h4 data-i18n="label_impact">Impacto no Negócio</h4>
+                <p data-i18n="c3_impact">Redução de 80% no tempo de fechamento gerencial (de 15 para 3 dias), elevando a velocidade e precisão das decisões da diretoria.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP & GOVERNANCE -->
+    <section id="leadership">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="lead_kicker">Gestão & Estratégia</div>
+          <h2 class="section-title" data-i18n="lead_title">Liderança Executiva</h2>
+          <p class="section-desc" data-i18n="lead_desc">
+            Combinação de visão estratégica de negócios, rigor de governança e gestão humanizada de especialistas técnicos.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon">01</div>
+            <h3 data-i18n="p1_title">Liderança de Times & Orçamento</h3>
+            <p data-i18n="p1_desc">Recrutamento, formação e gestão direta de engenheiros e analistas de dados, administrando orçamento anual acima de R$ 500 mil (CAPEX/OPEX) com foco em entrega de OKRs executivos.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">02</div>
+            <h3 data-i18n="p2_title">Governança, LGPD & Data Quality</h3>
+            <p data-i18n="p2_desc">Experiência comprovada em ambientes auditados e regulados (ANAC, Ministério da Economia, BACEN, Saúde), garantindo catálogo de dados, observabilidade e conformidade sem engessar o negócio.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">03</div>
+            <h3 data-i18n="p3_title">Data Strategy & Cultura Data-Driven</h3>
+            <p data-i18n="p3_desc">Democratização do acesso à informação via Self-Service BI, programas de Data Literacy e alinhamento contínuo entre áreas de negócio, FP&A e alta liderança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE EXPERIENCE & EDUCATION -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="exp_kicker">Credenciais & Carreira</div>
+          <h2 class="section-title" data-i18n="exp_title">Trajetória & Formação</h2>
+        </div>
+
+        <div class="exp-grid">
+          <!-- TIMELINE -->
+          <div class="timeline-box">
+            <h3 class="box-heading" data-i18n="exp_box_title">Experiência de Liderança & Dados</h3>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t1_role">Gerente de Data Analytics — G4F Soluções Corporativas</div>
+              <div class="timeline-meta">01/2025 – 09/2026</div>
+              <p class="timeline-desc" data-i18n="t1_desc">Liderança da operação corporativa de Dados (5 especialistas, orçamento > R$ 500k/ano), migração para Microsoft Fabric (-70% tempo), Governança (-90% falhas) e parceria com FP&A (-80% fechamento).</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t2_role">Coordenador de Data Analytics — G4F Soluções Corporativas</div>
+              <div class="timeline-meta">08/2023 – 01/2025</div>
+              <p class="timeline-desc" data-i18n="t2_desc">Estruturação da área de Inteligência de Dados (+90% capacidade de entrega com Scrum e CI/CD) e expansão do Self-Service BI para 100% das diretorias (68 usuários ativos).</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t3_role">Analista de Dados Sênior — G4F Soluções Corporativas</div>
+              <div class="timeline-meta">09/2021 – 07/2023</div>
+              <p class="timeline-desc" data-i18n="t3_desc">Arquitetura dimensional (Star Schema) e redução de 50% no retrabalho de consolidação de indicadores gerenciais.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t4_role">Consultor & Analista de BI — Ministério da Economia & ANAC</div>
+              <div class="timeline-meta">07/2019 – 10/2021</div>
+              <p class="timeline-desc" data-i18n="t4_desc">Arquitetura de Data Warehouse, pipelines ETL/SQL e painéis executivos para 5 secretarias ministeriais e superintendência regulatória sob rigor de auditoria.</p>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-role" data-i18n="t5_role">Liderança de TI & Infraestrutura — Saúde, Mercado Imobiliário & BACEN</div>
+              <div class="timeline-meta">05/2008 – 06/2018</div>
+              <p class="timeline-desc" data-i18n="t5_desc">10 anos em gestão de TI, auditoria externa ITIL, redução de 45% em incidentes críticos hospitalares e redução de 30% nos custos de infraestrutura.</p>
+            </div>
+          </div>
+
+          <!-- EDUCATION & CERTIFICATIONS -->
+          <div class="edu-box">
+            <h3 class="box-heading" data-i18n="edu_box_title">Formação Executiva & Acadêmica</h3>
+
+            <div class="edu-item">
+              <div class="edu-title" data-i18n="edu1_title">Programa de Desenvolvimento de Dirigentes (PDD)</div>
+              <div class="edu-inst">FDC — Fundação Dom Cabral • 2025 – 2026</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-title" data-i18n="edu2_title">Especialização em Ciência de Dados e Big Data</div>
+              <div class="edu-inst">PUC Minas • 2021 – 2023</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-title" data-i18n="edu3_title">Bacharelado em Sistemas de Informação</div>
+              <div class="edu-inst">UPIS • 2010 – 2014</div>
+            </div>
+
+            <h3 class="box-heading" style="margin-top: 28px; margin-bottom: 12px;" data-i18n="cert_box_title">Certificações</h3>
+            <div class="cert-badges">
+              <span class="cert-badge">ITIL Foundation</span>
+              <span class="cert-badge">Scrum Foundation (SFPC)</span>
+              <span class="cert-badge">DevOps Essentials (DEPC)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK BY LAYER -->
+    <section id="stack">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker" data-i18n="stack_kicker">Ecossistema Técnico</div>
+          <h2 class="section-title" data-i18n="stack_title">Competências & Stack</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-box">
+            <h3 data-i18n="s1_title">Cloud, Data Warehouse & Lakehouse</h3>
+            <div class="stack-pills">
+              <span class="stack-pill">Microsoft Fabric</span>
+              <span class="stack-pill">AWS</span>
+              <span class="stack-pill">Google Cloud (GCP)</span>
+              <span class="stack-pill">Data Warehouse & Lakehouse</span>
+              <span class="stack-pill">Modelagem Dimensional</span>
+            </div>
+          </div>
+
+          <div class="stack-box">
+            <h3 data-i18n="s2_title">Engenharia, ETL/ELT & Orquestração</h3>
+            <div class="stack-pills">
+              <span class="stack-pill">SQL</span>
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">dbt</span>
+              <span class="stack-pill">Apache Airflow</span>
+              <span class="stack-pill">Git & GitHub</span>
+              <span class="stack-pill">CI/CD para Dados</span>
+            </div>
+          </div>
+
+          <div class="stack-box">
+            <h3 data-i18n="s3_title">Analytics, BI & Domínios de Negócio</h3>
+            <div class="stack-pills">
+              <span class="stack-pill">Power BI (Service & Report Server)</span>
+              <span class="stack-pill">DAX & Power Query</span>
+              <span class="stack-pill">Financial Analytics (FP&A)</span>
+              <span class="stack-pill">People Analytics</span>
+              <span class="stack-pill">Self-Service BI & Storytelling</span>
+            </div>
+          </div>
+
+          <div class="stack-box">
+            <h3 data-i18n="s4_title">Governança, IA & Gestão Estratégica</h3>
+            <div class="stack-pills">
+              <span class="stack-pill">Data Governance & Catálogo</span>
+              <span class="stack-pill">Data Quality & LGPD</span>
+              <span class="stack-pill">IA Generativa (LLMs / RAG)</span>
+              <span class="stack-pill">Machine Learning & MLOps</span>
+              <span class="stack-pill">OKRs & CAPEX/OPEX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TECHNICAL PORTFOLIO CALLOUT (GITHUB) -->
+        <div class="github-callout">
+          <div class="github-callout-info">
+            <div class="github-badge" data-i18n="gh_badge">Hands-On & Arquitetura na Prática</div>
+            <h3 data-i18n="gh_title">Explore também meu Portfólio Técnico no GitHub</h3>
+            <p data-i18n="gh_desc">
+              Além da atuação executiva, mantenho repositórios públicos com arquiteturas de referência, pipelines de dados (Medallion/ELT), projetos em Python/SQL e provas de conceito em IA Generativa.
+            </p>
+          </div>
+          <a href="https://github.com/emerson7rodrigues" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="gh_cta">
+            Acessar Repositórios no GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER / CONTACT -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-cta">
+        <div>
+          <h2 data-i18n="footer_title">Vamos conversar sobre estratégia de dados?</h2>
+          <p data-i18n="footer_desc">Brasília, DF • Disponível para posições executivas (Head de Dados, Gerente de Data Analytics) e projetos estratégicos.</p>
+        </div>
+        <div class="hero-actions" style="margin-bottom: 0;">
+          <a href="mailto:emersonrodrygues@gmail.com" class="btn btn-primary" data-i18n="footer_email">emersonrodrygues@gmail.com</a>
+          <a href="https://linkedin.com/in/emersonrodrygues" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+          <a href="https://github.com/emerson7rodrigues" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub ↗</a>
+          <a href="./CV_EMERSON_S_RODRIGUES.pdf" target="_blank" class="btn btn-secondary" data-i18n="footer_cv">Currículo PDF ↗</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 EMERSON S. RODRIGUES.</span>
+        <span data-i18n="footer_note">Head de Dados | Gerente de Data Analytics | Data Strategy Lead</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- I18N BILINGUAL ENGINE & SCROLL SPY -->
+  <script>
+    const translations = {
+      pt: {
+        nav_about: "Sobre",
+        nav_cases: "Cases Executivos",
+        nav_leadership: "Liderança Executiva",
+        nav_exp: "Trajetória & Formação",
+        nav_stack: "Competências & Stack",
+        nav_contact: "Contato",
+        hero_eyebrow: "Head de Dados • Gerente de Data Analytics • Data Strategy Lead",
+        hero_title: "Estruturando e escalando operações de dados para <span>decisões executivas e eficiência operacional</span>.",
+        hero_subtitle: "Líder de dados com 19 anos atuando em TI, 7 anos na área de dados, dos quais mais de 3 anos à frente de equipes multidisciplinares. Atuação ponta a ponta em estratégia de dados, arquiteturas, governança, engenharia e analytics em ambientes corporativos e regulados (ANAC, Ministério da Economia).",
+        hero_cta_cases: "Explorar Estudos de Caso",
+        hero_cta_cv: "Baixar Currículo",
+        metric_1: "Redução no fechamento gerencial com FP&A (de 15 para 3 dias)",
+        metric_2: "Redução no tempo de processamento de pipelines na migração para Cloud",
+        metric_3: "Mitigação de falhas de integridade em indicadores críticos via Data Quality",
+        metric_4: "Gestão de orçamento anual e liderança de equipe multidisciplinar",
+        about_kicker: "Resumo Executivo",
+        about_title: "Quem sou",
+        about_p1: "Líder de dados com <strong>19 anos atuando em TI</strong>, <strong>7 anos na área de dados</strong>, dos quais mais de <strong>3 anos à frente de equipes</strong>, estruturando e escalando operações de dados em ambientes corporativos e regulados (ANAC, Ministério da Economia).",
+        about_p2: "Atuação ponta a ponta em <strong>estratégia de dados</strong>, <strong>arquiteturas (Cloud e On-premises)</strong>, <strong>engenharia (SQL, Python, ETL/ELT)</strong>, <strong>governança (LGPD, Data Quality, Catálogo de Dados)</strong> e <strong>analytics (Power BI)</strong>, com foco em eficiência operacional, tomada de decisão baseada em dados e promoção de cultura data-driven.",
+        about_highlights_title: "Principais Resultados",
+        about_r1: "Estruturação da área de dados do zero;",
+        about_r2: "Redução de mais de 70% no tempo de processamento de pipelines;",
+        about_r3: "Redução de 90% das falhas de integridade em indicadores críticos;",
+        about_r4: "Em parceria com o time de FP&A, redução de 80% no tempo de fechamento gerencial (de 15 para 3 dias);",
+        about_r5: "Gestão de equipe multidisciplinar com orçamento anual acima de R$ 500 mil;",
+        about_r6: "Alinhamento de OKRs analíticos à estratégia executiva.",
+        cases_kicker: "Portfólio de Impacto",
+        cases_title: "Cases Executivos",
+        cases_desc: "Iniciativas lideradas em ambientes corporativos e regulados, estruturadas sob a ótica de negócio, arquitetura e resultados auditáveis.",
+        label_context: "Contexto",
+        label_arch: "Arquitetura & Ação",
+        label_result: "Entrega & Adoção",
+        label_impact: "Impacto no Negócio",
+        c1_domain: "Transformação Organizacional & Cultura Data-Driven",
+        c1_title: "Estruturação da Área de Inteligência de Dados & Escala de Self-Service BI",
+        c1_context: "Necessidade de formalizar a área de Inteligência de Dados em operação corporativa de grande porte, superando processos manuais, silos de informação e baixa padronização de KPIs.",
+        c1_arch: "Estruturação da área do zero com processos ágeis (Scrum), versionamento e esteiras de CI/CD para dados. Criação de camada semântica padronizada, catálogo de KPIs e programas de Data Literacy.",
+        c1_result: "Expansão do Self-Service BI para 100% das diretorias e áreas de negócio, atingindo 68 usuários ativos mensais com autonomia analítica e governança.",
+        c1_impact: "Aumento de 90% na capacidade de entrega de projetos analíticos e redução de 50% no retrabalho de consolidação de indicadores gerenciais.",
+        c2_domain: "Modernização Cloud, Engenharia & Data Quality",
+        c2_title: "Migração On-Premises para Microsoft Fabric & Framework de Governança",
+        c2_context: "Fluxos legados em arquitetura on-premises com gargalos de processamento e ausência de observabilidade automatizada sobre a integridade dos indicadores críticos.",
+        c2_arch: "Liderança da migração e padronização dos fluxos ETL/ELT de ambiente on-premises (Airflow) para Cloud (Microsoft Fabric), com transformações versionadas em dbt/Git e framework de Data Quality.",
+        c2_result: "Orquestração automatizada em arquitetura Lakehouse/DW corporativo com catálogo de dados ativo, linhagem, controle de acesso LGPD e regras automatizadas de observabilidade.",
+        c2_impact: "Redução superior a 70% no tempo de processamento dos pipelines e mitigação de 90% das falhas de integridade em indicadores executivos.",
+        c3_domain: "Financial Analytics, FP&A & Setor Regulado",
+        c3_title: "Aceleração do Fechamento Gerencial (FP&A) & Analytics em Alta Criticidade",
+        c3_context: "Ciclo longo de consolidação financeira (15 dias) para fechamento gerencial e necessidade histórica de entregas auditáveis em ambientes de alta regulação (ANAC e Ministério da Economia).",
+        c3_arch: "Integração de arquitetura dimensional (Star Schema), pipelines automatizados em SQL/Python, dashboards executivos em Power BI e modelos analíticos preditivos em parceria direta com FP&A.",
+        c3_result: "Painéis executivos de margem, orçamento e políticas públicas operando sob padrões rigorosos de conformidade, auditoria e alinhamento a OKRs estratégicos.",
+        c3_impact: "Redução de 80% no tempo de fechamento gerencial (de 15 para 3 dias), elevando a velocidade e precisão das decisões da diretoria.",
+        lead_kicker: "Gestão & Estratégia",
+        lead_title: "Liderança Executiva",
+        lead_desc: "Combinação de visão estratégica de negócios, rigor de governança e gestão humanizada de especialistas técnicos.",
+        p1_title: "Liderança de Times & Orçamento",
+        p1_desc: "Recrutamento, formação e gestão direta de engenheiros e analistas de dados, administrando orçamento anual acima de R$ 500 mil (CAPEX/OPEX) com foco em entrega de OKRs executivos.",
+        p2_title: "Governança, LGPD & Data Quality",
+        p2_desc: "Experiência comprovada em ambientes auditados e regulados (ANAC, Ministério da Economia, BACEN, Saúde), garantindo catálogo de dados, observabilidade e conformidade sem engessar o negócio.",
+        p3_title: "Data Strategy & Cultura Data-Driven",
+        p3_desc: "Democratização do acesso à informação via Self-Service BI, programas de Data Literacy e alinhamento contínuo entre áreas de negócio, FP&A e alta liderança.",
+        exp_kicker: "Credenciais & Carreira",
+        exp_title: "Trajetória & Formação",
+        exp_box_title: "Experiência de Liderança & Dados",
+        t1_role: "Gerente de Data Analytics — G4F Soluções Corporativas",
+        t1_desc: "Liderança da operação corporativa de Dados (5 especialistas, orçamento > R$ 500k/ano), migração para Microsoft Fabric (-70% tempo), Governança (-90% falhas) e parceria com FP&A (-80% fechamento).",
+        t2_role: "Coordenador de Data Analytics — G4F Soluções Corporativas",
+        t2_desc: "Estruturação da área de Inteligência de Dados (+90% capacidade de entrega com Scrum e CI/CD) e expansão do Self-Service BI para 100% das diretorias (68 usuários ativos).",
+        t3_role: "Analista de Dados Sênior — G4F Soluções Corporativas",
+        t3_desc: "Arquitetura dimensional (Star Schema) e redução de 50% no retrabalho de consolidação de indicadores gerenciais.",
+        t4_role: "Consultor & Analista de BI — Ministério da Economia & ANAC",
+        t4_desc: "Arquitetura de Data Warehouse, pipelines ETL/SQL e painéis executivos para 5 secretarias ministeriais e superintendência regulatória sob rigor de auditoria.",
+        t5_role: "Liderança de TI & Infraestrutura — Saúde, Mercado Imobiliário & BACEN",
+        t5_desc: "10 anos em gestão de TI, auditoria externa ITIL, redução de 45% em incidentes críticos hospitalares e redução de 30% nos custos de infraestrutura.",
+        edu_box_title: "Formação Executiva & Acadêmica",
+        edu1_title: "Programa de Desenvolvimento de Dirigentes (PDD)",
+        edu2_title: "Especialização em Ciência de Dados e Big Data",
+        edu3_title: "Bacharelado em Sistemas de Informação",
+        cert_box_title: "Certificações",
+        stack_kicker: "Ecossistema Técnico",
+        stack_title: "Competências & Stack",
+        s1_title: "Cloud, Data Warehouse & Lakehouse",
+        s2_title: "Engenharia, ETL/ELT & Orquestração",
+        s3_title: "Analytics, BI & Domínios de Negócio",
+        s4_title: "Governança, IA & Gestão Estratégica",
+        gh_badge: "Hands-On & Arquitetura na Prática",
+        gh_title: "Explore também meu Portfólio Técnico no GitHub",
+        gh_desc: "Além da atuação executiva, mantenho repositórios públicos com arquiteturas de referência, pipelines de dados (Medallion/ELT), projetos em Python/SQL e provas de conceito em IA Generativa.",
+        gh_cta: "Acessar Repositórios no GitHub ↗",
+        footer_title: "Vamos conversar sobre estratégia de dados?",
+        footer_desc: "Brasília, DF • Disponível para posições executivas (Head de Dados, Gerente de Data Analytics) e projetos estratégicos.",
+        footer_email: "emersonrodrygues@gmail.com",
+        footer_cv: "Currículo PDF ↗",
+        footer_note: "Head de Dados | Gerente de Data Analytics | Data Strategy Lead"
+      },
+      en: {
+        nav_about: "About",
+        nav_cases: "Executive Cases",
+        nav_leadership: "Leadership & Governance",
+        nav_exp: "Career & Education",
+        nav_stack: "Architecture & Stack",
+        nav_contact: "Contact",
+        hero_eyebrow: "Head of Data • Data Analytics Manager • Data Strategy Lead",
+        hero_title: "Building and scaling data operations for <span>executive decisions and operational efficiency</span>.",
+        hero_subtitle: "Data Leader with 19 years in IT and 7 years dedicated to Data & Analytics — leading multidisciplinary teams, governance, and modern architectures across corporate and regulated environments (ANAC, Ministry of Economy, Central Bank of Brazil).",
+        hero_cta_cases: "Explore Case Studies",
+        hero_cta_cv: "Download Resume (PDF)",
+        metric_1: "Reduction in management closing cycles with FP&A (from 15 to 3 days)",
+        metric_2: "Reduction in pipeline processing time during Cloud migration",
+        metric_3: "Mitigation of integrity failures in critical KPIs via Data Quality",
+        metric_4: "Annual budget management and leadership of multidisciplinary team",
+        about_kicker: "Executive Summary",
+        about_title: "About Me",
+        about_p1: "Data Leader with <strong>19 years in IT</strong> and <strong>7 years in the data field</strong>, including over <strong>3 years leading teams</strong>, structuring and scaling data operations across corporate and regulated environments (ANAC, Ministry of Economy).",
+        about_p2: "End-to-end expertise in <strong>data strategy</strong>, <strong>architectures (Cloud and On-premises)</strong>, <strong>data engineering (SQL, Python, ETL/ELT)</strong>, <strong>governance (LGPD, Data Quality, Data Catalog)</strong>, and <strong>analytics (Power BI)</strong>, focused on operational efficiency, data-driven decision-making, and fostering a data-driven culture.",
+        about_highlights_title: "Key Results",
+        about_r1: "Built the Data department from scratch;",
+        about_r2: "Over 70% reduction in data pipeline processing time;",
+        about_r3: "90% reduction in integrity failures across critical indicators;",
+        about_r4: "In partnership with FP&A, reduced managerial closing time by 80% (from 15 to 3 days);",
+        about_r5: "Managed a multidisciplinary team with an annual budget exceeding BRL 500k;",
+        about_r6: "Aligned analytical OKRs with executive business strategy.",
+        cases_kicker: "Impact Portfolio",
+        cases_title: "Executive Case Studies",
+        cases_desc: "Initiatives led across corporate and regulated sectors, structured around business context, architecture, and auditable outcomes.",
+        label_context: "Context",
+        label_arch: "Architecture & Action",
+        label_result: "Delivery & Adoption",
+        label_impact: "Business Impact",
+        c1_domain: "Organizational Transformation & Data-Driven Culture",
+        c1_title: "Establishing the Data Intelligence Area & Scaling Self-Service BI",
+        c1_context: "Need to formalize the Data Intelligence department within a large corporate operation, overcoming manual workflows, data silos, and inconsistent KPI definitions.",
+        c1_arch: "Built the department from scratch with agile workflows (Scrum), version control, and CI/CD pipelines for data. Created a standardized semantic layer, KPI catalog, and Data Literacy programs.",
+        c1_result: "Expanded Self-Service BI to 100% of business units and executive boards, reaching 68 monthly active users with governed analytical autonomy.",
+        c1_impact: "90% increase in analytical project delivery capacity and 50% reduction in manual rework for management reporting.",
+        c2_domain: "Cloud Modernization, Engineering & Data Quality",
+        c2_title: "On-Premises to Microsoft Fabric Migration & Governance Framework",
+        c2_context: "Legacy on-premises pipelines suffering from processing bottlenecks and lacking automated observability over critical business indicators.",
+        c2_arch: "Led the migration and standardization of ETL/ELT workflows from on-premises (Airflow) to Cloud (Microsoft Fabric), featuring dbt/Git versioned transformations and a Data Quality framework.",
+        c2_result: "Automated orchestration on a corporate Lakehouse/DW architecture with an active data catalog, lineage, LGPD access controls, and automated observability rules.",
+        c2_impact: "Over 70% reduction in pipeline processing time and 90% mitigation of integrity failures across executive KPIs.",
+        c3_domain: "Financial Analytics, FP&A & Regulated Sector",
+        c3_title: "Accelerating Managerial Closing (FP&A) & High-Criticality Analytics",
+        c3_context: "Lengthy 15-day financial consolidation cycle for management closing alongside historical mandates for auditable analytics in regulated government agencies (ANAC & Ministry of Economy).",
+        c3_arch: "Integrated dimensional modeling (Star Schema), automated SQL/Python pipelines, executive Power BI dashboards, and predictive analytics in close partnership with FP&A.",
+        c3_result: "Executive dashboards tracking margin, budgets, and public policies under strict compliance, auditability, and strategic OKR alignment.",
+        c3_impact: "80% reduction in management closing cycle (from 15 to 3 days), significantly accelerating executive decision-making.",
+        lead_kicker: "Management & Strategy",
+        lead_title: "Executive Leadership Pillars",
+        lead_desc: "Combining strategic business acumen, governance rigor, and people-centered leadership of technical specialists.",
+        p1_title: "Team & Budget Leadership",
+        p1_desc: "Recruiting, mentoring, and managing data engineers and analysts while overseeing an annual budget exceeding BRL 500k (CAPEX/OPEX) aligned with executive OKRs.",
+        p2_title: "Governance, LGPD & Data Quality",
+        p2_desc: "Proven track record in audited and regulated environments (ANAC, Ministry of Economy, BACEN, Healthcare), ensuring data catalogs, observability, and compliance without slowing delivery.",
+        p3_title: "Data Strategy & Data-Driven Culture",
+        p3_desc: "Democratizing data access through Self-Service BI, Data Literacy initiatives, and continuous alignment across business units, FP&A, and C-Level leadership.",
+        exp_kicker: "Credentials & Career",
+        exp_title: "Executive Career & Education",
+        exp_box_title: "Leadership & Data Experience",
+        t1_role: "Data Analytics Manager — G4F Soluções Corporativas",
+        t1_desc: "Led corporate Data operations (5 specialists, >BRL 500k/yr budget), Microsoft Fabric migration (-70% runtime), Data Governance (-90% failures), and FP&A partnership (-80% closing cycle).",
+        t2_role: "Data Analytics Coordinator — G4F Soluções Corporativas",
+        t2_desc: "Built the Data Intelligence area (+90% delivery capacity via Scrum & CI/CD) and scaled Self-Service BI to 100% of executive boards (68 monthly active users).",
+        t3_role: "Senior Data Analyst — G4F Soluções Corporativas",
+        t3_desc: "Designed dimensional models (Star Schema) and reduced management KPI consolidation rework by 50%.",
+        t4_role: "Senior BI Consultant & Analyst — Ministry of Economy & ANAC",
+        t4_desc: "Architected Data Warehouses, ETL/SQL pipelines, and executive dashboards for 5 ministerial secretariats and aviation regulatory divisions under strict audit standards.",
+        t5_role: "IT Leadership & Infrastructure — Healthcare, Real Estate & BACEN",
+        t5_desc: "10 years in IT management, ITIL external audits, 45% reduction in critical hospital incidents, and 30% infrastructure cost savings.",
+        edu_box_title: "Executive & Academic Education",
+        edu1_title: "Executive Development Program (PDD)",
+        edu2_title: "Postgraduate Degree in Data Science & Big Data",
+        edu3_title: "B.Sc. in Information Systems",
+        cert_box_title: "Certifications",
+        stack_kicker: "Technical Ecosystem",
+        stack_title: "Capabilities & Architecture by Layer",
+        s1_title: "Cloud, Data Warehouse & Lakehouse",
+        s2_title: "Engineering, ETL/ELT & Orchestration",
+        s3_title: "Analytics, BI & Business Domains",
+        s4_title: "Governance, AI & Strategic Management",
+        gh_badge: "Hands-On & Applied Architecture",
+        gh_title: "Explore my Technical Portfolio on GitHub",
+        gh_desc: "Alongside executive leadership, I maintain public repositories featuring reference architectures, data pipelines (Medallion/ELT), Python/SQL projects, and Generative AI proofs of concept.",
+        gh_cta: "Explore GitHub Repositories ↗",
+        footer_title: "Let's discuss data strategy?",
+        footer_desc: "Brasília, Brazil • Available for executive leadership roles (Head of Data, Data Analytics Manager) and strategic advisory.",
+        footer_email: "emersonrodrygues@gmail.com",
+        footer_cv: "Resume PDF ↗",
+        footer_note: "Head of Data | Data Analytics Manager | Data Strategy Lead"
+      }
+    };
+
+    const langBtns = document.querySelectorAll('.lang-btn');
+    const i18nElements = document.querySelectorAll('[data-i18n]');
+
+    function setLanguage(lang) {
+      i18nElements.forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.innerHTML = translations[lang][key];
+        }
+      });
+
+      langBtns.forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      });
+
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+      localStorage.setItem('portfolio_lang', lang);
+    }
+
+    langBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        setLanguage(btn.getAttribute('data-lang'));
+      });
+    });
+
+    const savedLang = localStorage.getItem('portfolio_lang') || 'pt';
+    setLanguage(savedLang);
+
+    // Active nav highlight on scroll (UX orientation)
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120;
+        if (window.scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navItems.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>
